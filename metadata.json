@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Absensi Siswa",
+  "description": "Aplikasi website absensi online untuk para siswa dengan fitur pencatatan otomatis dan laporan mingguan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
